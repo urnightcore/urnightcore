@@ -1,4 +1,4 @@
-<img width="500" height="225" alt="88789d3f1da25617796eedaa4190d76c" src="https://github.com/user-attachments/assets/e6254b91-eb5a-4efa-982c-9099e4957b8d" />
+<img width="720" height="481" alt="1260" src="https://github.com/user-attachments/assets/b5071024-a9a1-4445-a226-14d1979dfc0f" />
 
 see u ag
 ` # stdy a og `
